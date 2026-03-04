@@ -1,0 +1,60 @@
+.lightMode, .darkMode {
+    width: 100%;
+}
+
+.lightMode {
+    background-color: #ffffff;
+}
+
+.lightMode .divCopy {
+    border-top: 2px solid #cccccc;
+}
+
+.darkMode {
+    background-color: #252525;
+}
+
+.darkMode .divCopy {
+    border-top: 2px solid #747272;
+}
+
+.primeiraDiv {
+      padding: 100px 0px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      color:#8a8fa3;
+}
+
+.divTexto{
+    max-width: 600px;
+    margin: 0 auto;
+    text-align: center;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    gap:30px;
+    font-size: 16px;
+}
+
+.divImagem {
+    max-width: 375px;
+    padding: 30px;
+    display: flex;
+    gap:8px;
+}
+.RedesSociais {
+    width: 45px;
+    height: 45px;
+}
+
+.divCopy {
+    text-align: center;
+    padding: 20px 0px;
+    font-size: 16px;
+    color:#8a8fa3;
+}
+
+.divCopy span {
+    color:#feb633;
+}

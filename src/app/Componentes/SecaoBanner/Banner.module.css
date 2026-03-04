@@ -1,0 +1,46 @@
+.banner {
+    width: 100%;
+    height: 90vh;
+    display: flex;
+}
+
+.banner div {
+    width: 50%;
+}
+
+.divTexto {
+    padding: 0 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    background-color: #fafbfc;
+    color:#022144;
+}
+
+.divTexto p {
+    font-size: 12px;
+    
+}
+
+.divTexto h2{
+    font-size: 50px;
+}
+.divTexto span {
+    font-size: 50px;
+}
+
+.backImg {
+    background-image: url('../../../../public/banner.jpg');
+    background-position: center;
+    background-size: cover;
+}
+
+@media (max-width:768px){
+    .backImg {
+        background-image: none;
+        display: none;
+    }
+    .divTexto {
+        flex: 1;
+    }
+}

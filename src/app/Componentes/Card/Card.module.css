@@ -1,0 +1,50 @@
+.lightMode, .darkMode {
+    width: 300px;
+    padding: 70px 30px;
+    display: flex;
+    flex-direction: column;
+    gap:20px;
+    color:#000000;
+    border:1px solid #d4d0d0;
+}
+
+
+.darkMode .card h3{
+    color:#ccc;
+}
+
+.darkMode .card span{
+    color:#ccc;
+}
+.darkMode .card small{
+    color:#ccc;
+}
+.card {
+    display: flex;
+    flex-direction: column;
+    gap:5px;
+}
+
+.card  span {
+    font-size: 16px;
+}
+.card h3 {
+    font-size: 24px;
+}
+.card small {
+    font-size: 14px;
+    font-style: italic;
+}
+
+.card p {
+    font-size: 16px;
+}
+
+
+@media (max-width:768px){
+    .lightMode, .darkMode {
+        width: 100%;
+        height: auto;
+        padding: 30px 15px;
+    }
+}

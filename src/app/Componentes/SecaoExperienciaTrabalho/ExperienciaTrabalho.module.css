@@ -1,0 +1,84 @@
+.lightMode, .darkMode{
+    width: 100%;
+    padding:70px 30px;
+    display: flex;
+    flex-direction: column;
+    gap:20px;
+}
+.lightMode{
+    background-color: #f6f8fc;
+}
+
+.lightMode p {
+    color:#8a8fa3;
+}
+.lightMode h2 {
+    color:#32333c;
+    
+}
+
+.textos h2::after {
+    content: " ";
+    width: 20%;
+    height: 8px;
+    background-color: #feb633;;
+    position:absolute;
+    bottom:-3px;
+    left:40%;
+    border-radius: 3px;
+
+
+}
+
+.darkMode {
+    background-color: #393838;
+}
+
+.darkMode h2 {
+    color:#ccc;
+}
+
+.darkMode p {
+    color:#ccc;
+}
+
+
+.textos {
+    max-width: 768px;
+    width: 100%;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap:30px;
+    text-align: center;
+}
+.textos h2 {
+    font-size: 45px;
+    position: relative;
+    
+}
+
+.textos p {
+    font-size: 18px;
+    
+}
+.divCard {
+    max-width: 1024px;
+    width: 100%;
+    margin: 0 auto;
+    display: flex;
+    justify-content: center; 
+}
+
+@media (max-width:768px){
+    .lightMode, .darkMode {
+        padding: 35px 8px;
+    }
+
+    .divCard {
+        max-width: 768px;
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+    }
+}
